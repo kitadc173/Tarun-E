@@ -1,6 +1,6 @@
  <div align="center">
 
-# TARUN E
+# kitadc173
 
 ### Competitive Programmer | Problem Solver
 
