@@ -51,31 +51,9 @@ Explore my coding journey across different platforms!
 
 ---
 
-## 📈 GitHub Statistics
-
-\<div align="center">
+## 📈 GitHub 
 
 
-
-
-
-
-
-\</div>
-
----
-
-## 🛠️ Technologies & Skills
-
-\<div align="center">
-
-
-
-
-\
-
-
-\</div>
 
 ---
 
