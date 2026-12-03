@@ -1,80 +1,54 @@
+ <div align="center">
 
+# TARUN E
 
-\<div align="center">
+### Competitive Programmer | Problem Solver
 
-# 👋 Hey, I'm Tarun !
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FFFFFF&center=true&vCenter=true&width=500&lines=Consistency+%7C+Discipline+%7C+Growth;Solving+Problems%2C+Building+Solutions" />
 
-### 💻 Aspiring Software Developer | Competitive Programmer
+[![GitHub](https://img.shields.io/badge/GitHub-kitadc173-181717?style=flat-square&logo=github)](https://github.com/kitadc173)
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Competitive+Programmer;Problem+Solver;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Competitive+Programmer;Problem+Solver;Learning+Something+New+Every+Day)!" alt="Typing SVG" />
-
-
-
-
-
-\</div>
+</div>
 
 ---
 
-## 🚀 About Me
+## CODING PROFILES
 
-- 🎓 Computer Science Student
-- 💡 Interested in Programming and Problem Solving
-- 🧠 Practising Data Structures and Algorithms
-- 🔥 Improving my competitive programming skills
-- 🎯 Focused on continuous learning and development
+<div align="center">
 
----
+| Platform | Username | Profile |
+|:---|:---|:---|
+| 🟡 LeetCode | `kitadc173` | [View Profile](https://leetcode.com/u/kitadc173/) |
+| 🔵 Codeforces | `kit26tarune` | [View Profile](https://codeforces.com/profile/kit26tarune) |
+| 🟤 CodeChef | `tarun_arul` | [View Profile](https://www.codechef.com/users/tarun_arul) |
+| 🟢 HackerRank | `kit30adc173` | [View Profile](https://www.hackerrank.com/profile/kit30adc173) |
 
-## 🏆 My Coding Profiles
-
-Explore my coding journey across different platforms!
-
-\<div align="center">
-
-|    Platform   |                            My Profile                           |
-| :-----------: | :-------------------------------------------------------------: |
-|  🟡 LeetCode  |        [Visit Profile](https://leetcode.com/u/kitadc173/)       |
-|  🍜 CodeChef  |    [Visit Profile](https://www.codechef.com/users/tarun_arul)   |
-| 🔵 Codeforces |   [Visit Profile](https://codeforces.com/profile/kit26tarune)   |
-| 🟢 HackerRank | [Visit Profile](https://www.hackerrank.com/profile/kit30adc173) |
-
-\</div>
-
-### 📊 Live Coding Statistics
-
-
-
-### 🟡 LeetCode Statistics
-
-
+</div>
 
 ---
 
-## 📈 GitHub 
+## PROBLEM SOLVING STATISTICS
 
+<div align="center">
 
+<img src="https://crackalgo.in/api/widget/stats?leetcode=kitadc173&codeforces=kit26tarune&codechef=tarun_arul&hackerrank=kit30adc173&github=kitadc173&theme=dark" width="100%" alt="Live Coding Platform Statistics" />
+
+</div>
+
+### LeetCode Progress
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/kitadc173?theme=dark&font=Fira+Code&ext=activity)](https://leetcode.com/u/kitadc173/)
+
+</div>
 
 ---
 
-## 🎯 My Coding Goals
+<div align="center">
 
-- [ ] Solve coding problems consistently.
-- [ ] Improve DSA and problem-solving skills.
-- [ ] Participate in coding contests.
-- [ ] Build real-world projects.
-- [ ] Contribute to open-source projects.
+*One problem at a time. One step closer to mastery.*
 
----
+**Thanks for visiting my profile!**
 
-## 🌟 Thank You for Visiting!
-
-\<div align="center">
-
-### "Consistency is the key to success! 🚀"
-
-⭐ Thanks for visiting my profile!
-
-**Happy Coding! 💻**
-
-\</div>
+</div>
