@@ -1,6 +1,6 @@
 <div align="center">
 
-# TARUN ARUL
+# TARUN E
 
 ### Competitive Programmer
 
