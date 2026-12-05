@@ -51,16 +51,6 @@ Motto: "Dream Big. Code Bigger."
 
 ---
 
-## 🧩 LEETCODE STATS
-
-<p align="center">
-  <a href="https://leetcode.com/u/kitadc173/">
-    <img src="https://leetcard.jacoblin.cool/kitadc173?theme=dark&font=Baloo&ext=contest" width="80%" />
-  </a>
-</p>
-
----
-
 ## 📊 GITHUB STATISTICS
 
 <p align="center">
@@ -82,13 +72,7 @@ Motto: "Dream Big. Code Bigger."
 
 ---
 
-## 🐍 CONTRIBUTION SNAKE
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kitadc173/kitadc173/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
----
 
 ## 🌌 CONNECT WITH ME
 
