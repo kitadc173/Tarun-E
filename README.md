@@ -1,165 +1,116 @@
-import tkinter as tk
-from tkinter import messagebox
 
+<!-- CYBERPUNK DEVELOPER PROFILE -->
 
-jobs = [
-    ["ABC Manufacturing", "Machine Operator", "Coimbatore"],
-    ["Bright Engineering", "Electrician", "Tiruppur"],
-    ["Tech Solutions", "Python Developer", "Bengaluru"]
-]
+<p align="center">
+  <img src="./assets/cyberpunk-banner.png" width="100%" />
+</p>
 
+<h2 align="center">⚡ WELCOME TO MY DIGITAL WORLD ⚡</h2>
 
-def view_jobs():
-    job_window = tk.Toplevel(root)
-    job_window.title("Available Jobs")
-    job_window.geometry("500x400")
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=600&lines=Competitive+Programmer;DSA+Enthusiast;Developer;Problem+Solver;Code+Learn+Build+Repeat" />
+</p>
 
-    tk.Label(
-        job_window,
-        text="Available Job Opportunities",
-        font=("Arial", 16, "bold")
-    ).pack(pady=10)
+---
 
-    for job in jobs:
-        job_text = (
-            "Company: " + job[0] +
-            "\nJob Role: " + job[1] +
-            "\nLocation: " + job[2]
-        )
+## 👨‍💻 ABOUT ME
 
-        frame = tk.Frame(
-            job_window,
-            bd=2,
-            relief="groove",
-            padx=10,
-            pady=10
-        )
-        frame.pack(fill="x", padx=15, pady=8)
+```yaml
+Name: Tarun
+GitHub: kitadc173
+Role: Developer & Competitive Programmer
+Interests:
+  - Data Structures and Algorithms
+  - Competitive Programming
+  - Problem Solving
+  - Software Development
+Motto: "Dream Big. Code Bigger."
+```
 
-        tk.Label(
-            frame,
-            text=job_text,
-            justify="left"
-        ).pack(side="left")
+---
 
-        tk.Button(
-            frame,
-            text="Apply",
-            command=lambda role=job[1]: apply_job(role)
-        ).pack(side="right")
+## 🌐 CODING PROFILES
 
+<p align="center">
+  <a href="https://leetcode.com/u/kitadc173/">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://codeforces.com/profile/kit26tarune">
+    <img src="https://img.shields.io/badge/CODEFORCES-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
+  <a href="https://www.codechef.com/users/tarun_arul">
+    <img src="https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/kit30adc173">
+    <img src="https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+  </a>
+  <a href="https://codolio.com/profile/kitadc173">
+    <img src="https://img.shields.io/badge/CODOLIO-9B59FF?style=for-the-badge&logoColor=white" />
+  </a>
+</p>
 
-def apply_job(role):
-    messagebox.showinfo(
-        "Application",
-        "Application submitted for " + role
-    )
+---
 
+## 🧩 LEETCODE STATS
 
-def post_job():
-    company = company_entry.get()
-    role = role_entry.get()
-    location = location_entry.get()
+<p align="center">
+  <a href="https://leetcode.com/u/kitadc173/">
+    <img src="https://leetcard.jacoblin.cool/kitadc173?theme=dark&font=Baloo&ext=contest" width="80%" />
+  </a>
+</p>
 
-    if company == "" or role == "" or location == "":
-        messagebox.showwarning(
-            "Warning",
-            "Please fill all the details"
-        )
-    else:
-        jobs.append([company, role, location])
+---
 
-        messagebox.showinfo(
-            "Success",
-            "Job posted successfully"
-        )
+## 📊 GITHUB STATISTICS
 
-        company_entry.delete(0, tk.END)
-        role_entry.delete(0, tk.END)
-        location_entry.delete(0, tk.END)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kitadc173&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=BC13FE" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kitadc173&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=BC13FE" width="48%" />
+</p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kitadc173&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF" />
+</p>
 
-def about_project():
-    messagebox.showinfo(
-        "About Project",
-        "Industry Connect is a Python-based application "
-        "that connects industries with skilled workers. "
-        "It helps reduce manpower shortage and supports SDG 9."
-    )
+---
 
+## ⚙️ TECH STACK
 
-root = tk.Tk()
-root.title("Industry Connect")
-root.geometry("650x500")
-root.configure(bg="#eaf2f8")
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,git,github,vscode&theme=dark" />
+</p>
 
+---
 
-title = tk.Label(
-    root,
-    text="INDUSTRY CONNECT",
-    font=("Arial", 24, "bold"),
-    bg="#123c69",
-    fg="white",
-    padx=20,
-    pady=20
-)
-title.pack(fill="x")
+## 🐍 CONTRIBUTION SNAKE
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kitadc173/kitadc173/output/github-contribution-grid-snake-dark.svg" />
+</p>
 
-subtitle = tk.Label(
-    root,
-    text="Connecting Industries with Skilled Workers",
-    font=("Arial", 13),
-    bg="#eaf2f8"
-)
-subtitle.pack(pady=15)
+---
 
+## 🌌 CONNECT WITH ME
 
-tk.Button(
-    root,
-    text="View Available Jobs",
-    width=25,
-    command=view_jobs
-).pack(pady=8)
+<p align="center">
+  <a href="https://github.com/kitadc173">
+    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://codolio.com/profile/kitadc173">
+    <img src="https://img.shields.io/badge/CODOLIO-9B59FF?style=for-the-badge" />
+  </a>
+</p>
 
+---
 
-tk.Label(
-    root,
-    text="Post a New Job Vacancy",
-    font=("Arial", 16, "bold"),
-    bg="#eaf2f8"
-).pack(pady=15)
+<h3 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=18&duration=3000&color=BC13FE&center=true&vCenter=true&width=500&lines=KEEP+CODING...;KEEP+LEARNING...;KEEP+GROWING...;SEE+YOU+IN+THE+NEXT+COMMIT!" />
+</h3>
 
+<p align="center">
+  <b>⚡ CODE • LEARN • BUILD • REPEAT ⚡</b>
+</p>
 
-tk.Label(root, text="Company Name", bg="#eaf2f8").pack()
-company_entry = tk.Entry(root, width=40)
-company_entry.pack(pady=5)
-
-
-tk.Label(root, text="Job Role", bg="#eaf2f8").pack()
-role_entry = tk.Entry(root, width=40)
-role_entry.pack(pady=5)
-
-
-tk.Label(root, text="Location", bg="#eaf2f8").pack()
-location_entry = tk.Entry(root, width=40)
-location_entry.pack(pady=5)
-
-
-tk.Button(
-    root,
-    text="Post Job",
-    width=25,
-    command=post_job
-).pack(pady=12)
-
-
-tk.Button(
-    root,
-    text="About Project",
-    width=25,
-    command=about_project
-).pack(pady=8)
 
 
 
